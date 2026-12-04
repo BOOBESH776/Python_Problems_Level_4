@@ -1,10 +1,10 @@
-n = 4
-a = ""
+n = 8
+a =""
+b = " "
 for i in range(n,0,-1):
-    c = n - i
-    for x in range(c):
-        a = a + " "
-    for j in range(i):
+    for j in range(n-i):
+        a = a + b
+    for x in range(i):
         a = a + "* "
     print(a)
-    a=""
+    a = ""
