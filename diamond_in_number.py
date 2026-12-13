@@ -5,7 +5,7 @@ for i in range(1,n+1):
     for j in range(n-i):
         a = a + b
     for x in range(i):
-        if i>9:
+        if i==n:
             a = a + str(i) + " "
         else:
             a = a + str(i) + "  "
