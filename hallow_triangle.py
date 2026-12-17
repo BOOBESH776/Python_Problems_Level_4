@@ -7,13 +7,13 @@ for i in range(1,n+1):
         for j in range(n-i):
             a = a + b
         for x in range(i):
-            a = a + " *"
+            a = a + "* "
         print(a)
         a = ""
     else:
         for j in range(n-i):
             a = a + b
-        a = a + " *" + c + "*"
+        a = a + "*" + c + "*"
         print(a)
         a = ""
         c = c + "  "
